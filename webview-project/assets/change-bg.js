@@ -1,1 +1,1 @@
-document.body.style.backgroundColor = 'yellow';
+export default "document.body.style.backgroundColor = 'yellow';";

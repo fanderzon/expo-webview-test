@@ -1,1 +1,1 @@
-document.querySelector('h1').textContent = 'Hello You';
+export default "document.querySelector('h1').textContent = 'Hello You';";
