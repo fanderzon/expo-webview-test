@@ -8,6 +8,8 @@ import { Platform } from 'react-native';
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
+const accentColor = '#2979FF';
+
 export const Colors = {
   light: {
     text: '#11181C',
@@ -16,6 +18,12 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    accent: accentColor,
+    secondaryBackground: '#f7f7f7',
+    secondaryText: '#ffffff80',
+    borderColor: '#0000001a',
+    secondaryBorder: '#0000000d',
+    muted: '#00000066'
   },
   dark: {
     text: '#ECEDEE',
@@ -24,6 +32,12 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    accent: accentColor,
+    secondaryBackground: '#1e1e1e',
+    secondaryText: '#ffffff80',
+    borderColor: '#ffffff1a',
+    secondaryBorder: '#ffffff0d',
+    muted: '#ffffff66'
   },
 };
 
